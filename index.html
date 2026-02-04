@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <section class="login-card">
+            <h2>Login</h2>
+
+            <form id="loginForm" novalidate>
+                <!-- Email Field -->
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <small class="error" id="emailError"></small>
+                </div>
+
+                <!-- Password Field -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password">
+                    <small class="error" id="passwordError"></small>
+                </div>
+
+                <!-- Button -->
+                <button type="submit">Login</button>
+
+                <!-- Success Message -->
+                <p class="success" id="successMessage"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Link JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
